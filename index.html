@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お天気パズル サポート</title>
+<meta name="description" content="外が雨なら、盤面にも雨。現在地の本物の天気でルールが変わる、1日1問のパズル「お天気パズル」のサポートページです。">
+<meta property="og:title" content="お天気パズル">
+<meta property="og:description" content="外が雨なら、盤面にも雨。天気でルールが変わる1日1問のパズル。">
+<meta property="og:image" content="https://nekotatamao.github.io/otenkipuzzle-app/og_ja.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink: #1d2b3d; --soft: #52677d; --accent: #23709f; --paper: #ffffff; --line: #d5e3ee; --bg: #eef5fb; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eaf2fa; --soft: #a9bccd; --accent: #8cc8ef; --paper: #1b2738; --line: #34475e; --bg: #111a27; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px 16px 64px; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif; color: var(--ink); background: var(--bg); line-height: 1.85; }
+  main { max-width: 720px; margin: 0 auto; }
+  .nav { display: flex; justify-content: flex-end; font-size: 15px; }
+  header { display: flex; align-items: center; gap: 16px; margin: 8px 0 18px; }
+  header img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+  h1 { font-size: 28px; line-height: 1.3; margin: 0; }
+  .lead { color: var(--soft); margin: 2px 0 0; }
+  h2 { font-size: 18px; margin: 30px 0 8px; padding-bottom: 4px; border-bottom: 1px dashed var(--line); }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 4px 18px; margin: 10px 0; }
+  dt { font-weight: 700; margin-top: 14px; }
+  dd { margin: 4px 0 14px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  footer { margin-top: 36px; color: var(--soft); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="nav"><a href="en.html" hreflang="en">English</a></p>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>お天気パズル</h1>
+      <p class="lead">外が雨なら、盤面にも雨。天気でルールが変わる1日1問のパズル</p>
+    </div>
+  </header>
+
+  <p>しずくをスワイプで動かして、鉢の芽まで届けるパズルです。いまいる場所の本物の天気で、盤面のしかけが毎日かわります。少ない手数でクリアするほど、星が増えます。</p>
+
+  <h2>遊び方</h2>
+  <ul>
+    <li><strong>晴れ</strong>: 葉っぱは押すと1マス動きます。じゃまな葉っぱをどかして、道をひらきます。</li>
+    <li><strong>雨</strong>: 水のマスは通れません。葉っぱを水に押し込むと、浮かんで橋になります。</li>
+    <li><strong>雪</strong>: 雪の上では止まれず、滑ります。</li>
+    <li><strong>強風</strong>: 1手ごとに、しずくと葉っぱが風下へ1マス流されます。</li>
+    <li><strong>くもり・夜・霧</strong>: 見えないマスがあります。しずくが近づくと見えます。</li>
+    <li>盤面のマスをタップすると、そこにあるものの説明が出ます。</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <div class="card">
+    <dl>
+      <dt>問題はいつ変わりますか?</dt>
+      <dd>毎日0時(日本時間)に新しい問題になります。「今日の1問」は現在地の天気、「みんなの1問」は東京の天気で決まります。</dd>
+      <dt>天気が晴れのままです</dt>
+      <dd>「設定」→「天気」で「現在地の天気を使う」がオンになっているか、iOS の「設定」→「プライバシーとセキュリティ」→「位置情報サービス」で本アプリが許可されているかをご確認ください。通信できないときは晴れの問題になります。今日の1問の天気は、最初の1手を動かした時点で決まります。</dd>
+      <dt>位置情報はどう使われますか?</dt>
+      <dd>天気を調べるためだけに、約10kmに丸めてから Apple の天気サービスに送ります。広告には使いません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</dd>
+      <dt>ランキングに載りません</dt>
+      <dd>Game Center にサインインしてください。ランキングに送るのは、その日のうちに、ヒントを使わずにはじめてクリアしたときの手数です。</dd>
+      <dt>記録を別の端末に移したい</dt>
+      <dd>同じ Apple アカウントで iCloud がオンなら、自動で同期されます。「設定」→「データ」からバックアップのファイルを書き出して、別の端末で読み込むこともできます。</dd>
+      <dt>広告を消したい</dt>
+      <dd>「設定」→「広告」→「広告を削除」(500円・買い切り)で、すべての広告が出なくなります。機種変更のときは、同じ画面の「購入を復元」を押してください。</dd>
+    </dl>
+  </div>
+
+  <h2>お問い合わせ</h2>
+  <p>不具合やご意見は、<a href="https://forms.gle/fGAmbeLDpshgbAM8A">お問い合わせフォーム</a>からお寄せください。アプリの「設定」→「このアプリ」に出ているバージョンを書いていただくと、調べやすくなります。</p>
+
+  <footer>
+    <p><a href="privacy.html">プライバシーポリシー</a> ・ 天気のデータ: Apple Weather</p>
+    <p>© 2026 Susumu Yamanaka</p>
+  </footer>
+</main>
+</body>
+</html>

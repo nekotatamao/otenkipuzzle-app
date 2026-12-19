@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather Puzzle Support</title>
+<meta name="description" content="Rain outside? Rain on the board. Support for Weather Puzzle, a one-a-day puzzle whose rules change with your real local weather.">
+<meta property="og:title" content="Weather Puzzle">
+<meta property="og:description" content="Rain outside? Rain on the board. A daily puzzle whose rules change with the weather.">
+<meta property="og:image" content="https://nekotatamao.github.io/otenkipuzzle-app/og_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ja" href="./">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink: #1d2b3d; --soft: #52677d; --accent: #23709f; --paper: #ffffff; --line: #d5e3ee; --bg: #eef5fb; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eaf2fa; --soft: #a9bccd; --accent: #8cc8ef; --paper: #1b2738; --line: #34475e; --bg: #111a27; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px 16px 64px; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; color: var(--ink); background: var(--bg); line-height: 1.7; }
+  main { max-width: 720px; margin: 0 auto; }
+  .nav { display: flex; justify-content: flex-end; font-size: 15px; }
+  header { display: flex; align-items: center; gap: 16px; margin: 8px 0 18px; }
+  header img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+  h1 { font-size: 28px; line-height: 1.3; margin: 0; }
+  .lead { color: var(--soft); margin: 2px 0 0; }
+  h2 { font-size: 18px; margin: 30px 0 8px; padding-bottom: 4px; border-bottom: 1px dashed var(--line); }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 4px 18px; margin: 10px 0; }
+  dt { font-weight: 700; margin-top: 14px; }
+  dd { margin: 4px 0 14px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  footer { margin-top: 36px; color: var(--soft); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="nav"><a href="./" hreflang="ja">日本語</a></p>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Weather Puzzle</h1>
+      <p class="lead">Rain outside? Rain on the board. A daily puzzle shaped by the weather</p>
+    </div>
+  </header>
+
+  <p>Swipe the little droplet to the sprout in its pot. The board's rules change every day with the real weather where you are. The fewer moves you use, the more stars you earn.</p>
+
+  <h2>How to play</h2>
+  <ul>
+    <li><strong>Sunny</strong>: a leaf moves one square when you push it. Push leaves out of the way to open a path.</li>
+    <li><strong>Rain</strong>: you can't cross water. Push a leaf into the water and it floats, becoming a bridge.</li>
+    <li><strong>Snow</strong>: you can't stop on snow, so you slide.</li>
+    <li><strong>Windy</strong>: after every move, the droplet and leaves drift one square downwind.</li>
+    <li><strong>Cloudy, night and fog</strong>: some squares are hidden until the droplet comes near.</li>
+    <li>Tap any square on the board to learn what's on it.</li>
+  </ul>
+
+  <h2>FAQ</h2>
+  <div class="card">
+    <dl>
+      <dt>When does the puzzle change?</dt>
+      <dd>A new puzzle arrives every day at midnight Japan time (JST). Today's Puzzle uses your local weather; Everyone's Puzzle uses the weather in Tokyo.</dd>
+      <dt>The weather is always sunny</dt>
+      <dd>Check that "Use local weather" is on in Settings &gt; Weather, and that the App is allowed in iOS Settings &gt; Privacy &amp; Security &gt; Location Services. Without a connection, you get a sunny puzzle. Today's weather is locked in when you make your first move.</dd>
+      <dt>How is my location used?</dt>
+      <dd>Only to look up the weather. It is rounded to about 10 km (6 miles) before it is sent to Apple's weather service, and it is never used for ads. See the <a href="privacy-en.html">Privacy Policy</a>.</dd>
+      <dt>My score isn't on the leaderboard</dt>
+      <dd>Please sign in to Game Center. The leaderboard gets the moves from your first clear on the day of the puzzle, without hints.</dd>
+      <dt>Moving to a new device</dt>
+      <dd>With iCloud on and the same Apple Account, your records sync automatically. You can also export a backup file in Settings &gt; Data and import it on the other device.</dd>
+      <dt>Removing ads</dt>
+      <dd>Settings &gt; Advertising &gt; Remove Ads (one-time purchase) turns off all ads. On a new device, tap "Restore Purchase" on the same screen.</dd>
+    </dl>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Please send bug reports and feedback through the <a href="https://forms.gle/fGAmbeLDpshgbAM8A">contact form</a>. Including the version shown in the App's Settings helps us look into it.</p>
+
+  <footer>
+    <p><a href="privacy-en.html">Privacy Policy</a> · Weather data: Apple Weather</p>
+    <p>© 2026 Susumu Yamanaka</p>
+  </footer>
+</main>
+</body>
+</html>
